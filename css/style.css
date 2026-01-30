@@ -1,0 +1,310 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 900px;
+    background-color: rgb(227, 238, 201);
+    font-size: 20px;
+}
+.heder{
+    width:90%;
+    height: 70px;
+    background-color: rgb(163, 202, 159);
+    border-radius: 10px;
+    margin-left: 67px;
+    position: fixed;
+    top:0;
+    margin-top: 15px;
+    z-index: 20;
+}
+img{
+   margin-left: 100px;
+   width: 150px;
+   height: 75px;
+}
+.list{
+    list-style: none;
+    float: right;
+    margin: 25px 50px 0 0;
+}
+.list li{
+    display: inline;
+    margin-right: 50px;
+    text-transform: capitalize;
+    border: 0.25px solid rgb(132, 168, 125);
+    border-radius: 5px;
+    background-color: rgb(136, 184, 133);
+    padding: 0.5px 5px 0.5px 5px;
+    font-size: 20px;
+}
+.list li:hover{
+    background-color:rgb(227, 238, 201);
+    border:0.25px solid rgb(83, 110, 78);
+}
+.list li a{
+    text-decoration: none;
+    color:rgb(227, 238, 201);
+}
+.list li a:hover{
+    color:rgb(83, 110, 78);
+}
+/* ////////////////////////////////////////// */
+.div1{
+    width: 50px;
+    height: 25px;
+    border-bottom: 1.5px solid rgb(64, 158, 103);
+    margin:0 500px 40px 620px;
+}
+h2{
+    color: rgb(83, 110, 78);
+    font-size: 35px;
+    text-transform: capitalize;
+    margin: 110px 500px 0 540px;
+}
+.div2{
+    width:90%;
+    height: 630px;
+    border-radius: 5px;
+    background-color:rgb(136, 184, 133);
+    margin: auto;
+}
+.div3{
+    width: 250px;
+    height: 480px;
+    border: 1px solid rgb(83, 110, 78);
+    border-radius: 5px;
+    margin: 60px 50px 100px 100px;
+    float:left;
+}
+.titil1{
+    color: rgb(227, 238, 201);
+    text-transform: capitalize;
+    text-align: center;
+    font-size: 22px;
+    padding-top: 10px;
+}
+.div4{
+    width: 50px;
+    height:18px;
+    border-bottom: 1px solid rgb(83, 110, 78);
+    margin: auto;
+}
+.div5{
+    width: 90px;
+    height: 90px;
+    border-radius: 45px;
+    border: 1px solid rgb(83, 110, 78);
+    margin: 10px auto;
+    background-color:rgb(227, 238, 201);
+    color: rgb(83, 110, 78);
+}
+.p1{
+    color: rgb(83, 110, 78);
+    text-align: center;
+    margin-top: 20px;
+}
+.div6{
+    width: 200px;
+    height: 50px;
+    border-top: 2px solid rgb(83, 110, 78);
+    border-bottom: 1px solid rgb(83, 110, 78);
+    margin: auto;
+    text-align:center;
+}
+.p2{
+padding-top: 15px;
+color: rgb(227, 238, 201);
+}
+.p3{
+    color: rgb(227, 238, 201);
+    text-align: center;
+}
+.div7{
+        width: 200px;
+    height: 50px;
+    border-top: 1px solid rgb(83, 110, 78);
+    border-bottom: 1px solid rgb(83, 110, 78);
+    margin: auto;
+    text-align:center;
+}
+.p4{
+    color: rgb(227, 238, 201);
+    padding-top: 15px;
+}
+.but1{
+    background-color:rgb(83, 110, 78);
+    width: 100px;
+    height: 35px;
+    margin:10px 75px 10px 75px;
+    border: 0;
+    text-transform: uppercase;
+    color:rgb(227, 238, 201);
+    cursor: pointer;
+    border-radius: 5px;
+}
+.but1:hover{
+    background-color: rgb(227, 238, 201);
+    color: rgb(83, 110, 78);
+    border: 1px solid rgb(83, 110, 78);
+}
+/* /////////////////////////////////////////////////// */
+.div8{
+    width: 250px;
+    height: 480px;
+    border: 1px solid rgb(83, 110, 78);
+    border-radius: 5px;
+    margin: 60px 490px 100px 50px;
+     float:right; 
+}
+.titil2{
+    color: rgb(227, 238, 201);
+    text-transform: capitalize;
+    text-align: center;
+    font-size: 22px;
+    padding-top: 10px;
+}
+.div9{
+    width: 50px;
+    height:18px;
+    border-bottom: 1px solid rgb(83, 110, 78);
+    margin: auto;
+}
+.div10{
+    width: 90px;
+    height: 90px;
+    border-radius: 45px;
+    border: 1px solid rgb(83, 110, 78);
+    margin: 10px auto;
+    background-color: rgb(227, 238, 201);
+}
+.p5{
+    color: rgb(83, 110, 78);
+    text-align: center;
+    margin-top: 20px;
+}
+.div11{
+    width: 200px;
+    height: 50px;
+    border-top: 2px solid rgb(83, 110, 78);
+    border-bottom: 1px solid rgb(83, 110, 78);
+    margin: auto;
+    text-align:center;
+}
+.p6{
+    color: rgb(227, 238, 201);
+    padding-top: 15px;
+}
+.p7{
+    color: rgb(227, 238, 201);
+    text-align: center;
+}
+.div12{
+    width: 200px;
+    height: 50px;
+    border-top: 1px solid rgb(83, 110, 78);
+    border-bottom: 1px solid rgb(83, 110, 78);
+    margin: auto;
+    text-align:center;
+}
+.p8{
+    color: rgb(227, 238, 201);
+    padding-top: 15px;
+}
+.but2{
+    background-color: rgb(83, 110, 78);
+    color: rgb(227, 238, 201);
+    width: 100px;
+    height: 35px;
+    margin:10px 75px 10px 75px;
+    border: 0;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.but2:hover{
+    background-color:rgb(227, 238, 201);
+    color:rgb(83, 110, 78);
+    border:1px solid rgb(83, 110, 78);
+}
+/* ///////////////////////////////////////////////// */
+.div13{
+    width: 250px;
+    height: 480px;
+    border: 1px solid rgb(83, 110, 78);
+    border-radius: 5px;
+    margin: 60px 80px 100px 850px;
+    position: absolute;
+    float:left;
+}
+.titil3{
+    color: rgb(227, 238, 201);
+    text-transform: capitalize;
+    text-align: center;
+    font-size: 22px;
+    padding-top: 10px;
+}
+.div14{
+    width: 50px;
+    height:18px;
+    border-bottom: 1px solid rgb(83, 110, 78);
+    margin: auto;
+}
+.div15{
+    width: 90px;
+    height: 90px;
+    border-radius: 45px;
+    border: 1px solid rgb(83, 110, 78);
+    margin: 10px auto;
+    background-color:rgb(227, 238, 201);
+}
+.p9{
+    color: rgb(83, 110, 78);
+    text-align: center;
+    margin-top: 20px;
+}
+.div16{
+    width: 200px;
+    height: 50px;
+    border-top: 2px solid rgb(83, 110, 78);
+    border-bottom: 1px solid rgb(83, 110, 78);
+    margin: auto;
+    text-align:center;
+}
+.p10{
+    color: rgb(227, 238, 201);
+    padding-top: 15px;
+}
+.p11{
+    color: rgb(227, 238, 201);
+    text-align: center;
+}
+.div17{
+    width: 200px;
+    height: 50px;
+    border-top: 1px solid rgb(83, 110, 78);
+    border-bottom: 1px solid rgb(83, 110, 78);
+    margin: auto;
+    text-align:center;
+}
+.p12{
+    color: rgb(227, 238, 201);
+    padding-top: 15px;
+}
+.but3{
+    background-color: rgb(83, 110, 78);
+    color: rgb(227, 238, 201);
+    width: 100px;
+    height: 35px;
+    margin:10px 75px 10px 75px;
+    border: 0;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.but3:hover{
+    background-color:rgb(227, 238, 201);
+    color:rgb(83, 110, 78);
+    border: 1px solid rgb(83, 110, 78);
+}
